@@ -1,0 +1,16 @@
+Bem-vindo ao Gerador de Narração com Edge TTS!
+
+Este é um exemplo de texto que pode ser convertido em áudio usando vozes naturais e de alta qualidade.
+
+O Edge TTS oferece diversas vozes em português, tanto do Brasil quanto de Portugal, permitindo que você crie narrações profissionais para seus projetos.
+
+Você pode usar este gerador para:
+- Criar audiolivros
+- Narrar artigos e notícias
+- Produzir conteúdo para vídeos
+- Gerar materiais educacionais
+- Criar assistentes virtuais com voz
+
+As vozes são naturais e expressivas, tornando a experiência de audição muito mais agradável.
+
+Experimente diferentes vozes, velocidades e tons para encontrar a combinação perfeita para seu projeto!
