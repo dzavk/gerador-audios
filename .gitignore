@@ -4,6 +4,9 @@
 *.ogg
 *.m4a
 
+# Variáveis de ambiente
+.env
+
 # Python
 __pycache__/
 *.py[cod]
